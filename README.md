@@ -60,13 +60,13 @@ Ensure Spicetify is installed and working before proceeding.
 
 | Element | Hex |
 |---------|-----|
-| Main Background | `#060505` |
-| Sidebar | `#100f0e` |
+| Main Background | `#0d0c0b` |
+| Sidebar | `#161513` |
 | Text | `#d4be98` |
 | Subtext | `#bdae8b` |
 | Accent | `#e7bb5c` |
 | Button Hover | `#f0cc7a` |
-| Selected Row | `#1e1c1a` |
+| Selected Row | `#24221f` |
 | Notifications | `#7b8fd4` |
 | Error Notifications | `#b53535` |
 
